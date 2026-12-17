@@ -20,7 +20,7 @@
 <meta name="twitter:description" content="At Airbnb, Alvin Ding drove 20% of annual host growth worldwide. At Rise, he builds the AI systems his team uses to run growth campaigns.">
 <meta name="twitter:image" content="https://alvinding.com/og.png">
 <meta name="theme-color" content="#F3EFE6">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
@@ -112,7 +112,7 @@ html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
 a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+body{padding:0 max(28px, calc((100vw - 1064px) / 2))}
 
 /* top bar */
 .top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;font:500 13px/1 var(--mono);letter-spacing:.02em;color:var(--muted)}
@@ -225,7 +225,6 @@ details p{padding:0 0 22px;max-width:62ch;color:var(--ink-2)}
 </style>
 </head>
 <body>
-<div class="wrap">
 
 <header class="top">
   <a href="/">alvinding.com</a>
@@ -409,7 +408,5 @@ details p{padding:0 0 22px;max-width:62ch;color:var(--ink-2)}
   <span>&copy; 2026 Alvin Ding</span>
   <span><a href="https://www.linkedin.com/in/alvinding/" rel="me">LinkedIn</a> &middot; <a href="https://alvinding.substack.com/" rel="me">Substack</a> &middot; <a href="https://www.risegm.com/">Rise</a></span>
 </footer>
-
-</div>
 </body>
 </html>
